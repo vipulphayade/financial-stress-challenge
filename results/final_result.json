@@ -1,0 +1,20 @@
+{
+  "account": "xtero9",
+  "total_submissions": 82,
+  "final_rank": 50,
+  "selected": {
+    "candidate": "C03",
+    "submission_code": "VGCFygG7",
+    "public_score": 0.744516779,
+    "private_score": 0.735700239
+  },
+  "best_private_archived": {
+    "candidate": "C02",
+    "submission_code": "ZGSorB8s",
+    "public_score": 0.744515173,
+    "private_score": 0.735739456,
+    "private_gain_over_selected": 3.9217e-05,
+    "approx_final_private_rank_if_selected": 32
+  },
+  "insight": "C03 led public; C02 led private. Small public differences are noise-level."
+}

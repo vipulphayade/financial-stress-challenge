@@ -1,0 +1,109 @@
+{
+  "code_module": "src/validation/cv2.py",
+  "date_created": "2026-12-24",
+  "fold_support": [
+    {
+      "both_classes": true,
+      "fold": 0,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 1,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 2,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 3,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 4,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    }
+  ],
+  "fold_support_by_fold": {
+    "0": {
+      "both_classes": true,
+      "fold": 0,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    "1": {
+      "both_classes": true,
+      "fold": 1,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    "2": {
+      "both_classes": true,
+      "fold": 2,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    "3": {
+      "both_classes": true,
+      "fold": 3,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    "4": {
+      "both_classes": true,
+      "fold": 4,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    }
+  },
+  "folds_file": "CV_VERSION_2_STRATIFIED_5FOLD_SEED2026_folds.csv",
+  "folds_sha256": "b4042723cdef349c908e128a5e08cc40fe915b44267fc4f283547d75d4b86ba4",
+  "limitations": [
+    "reuses the same 40,000 training observations",
+    "training sets overlap with CV1 and across CV2 folds",
+    "not customer-disjoint and not chronological (no customer key or observation timestamp exists)",
+    "not an independent external test set; do not optimize repeatedly against CV2"
+  ],
+  "n_splits": 5,
+  "primary_framework_remains": "CV_VERSION_1_STRATIFIED_5FOLD_SEED42",
+  "reason": "Day 6 robustness check for shortlisted candidates only; same observations as CV1, overlapping training sets, not an independent external test set.",
+  "seed": 2026,
+  "shuffle": true,
+  "strategy": "StratifiedKFold",
+  "target_column": "liquidity_stress_next_30d",
+  "target_negative": 34000,
+  "target_positive": 6000,
+  "target_prevalence": 0.15,
+  "train_rows": 40000,
+  "train_sha256": "d7b5f10e7f7855644337ad2a8f460f8581596ffc787b0a1e11944bf7ed46f185",
+  "validation_version": "CV_VERSION_2_STRATIFIED_5FOLD_SEED2026"
+}

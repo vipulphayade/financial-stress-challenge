@@ -1,0 +1,73 @@
+{
+  "approval_status": "OWNER_APPROVED_AND_FROZEN",
+  "code_module": "src/validation/splits.py",
+  "fold_support": [
+    {
+      "both_classes": true,
+      "fold": 0,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 1,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 2,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 3,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    },
+    {
+      "both_classes": true,
+      "fold": 4,
+      "n": 8000,
+      "negative": 6800,
+      "positive": 1200,
+      "prevalence": 0.15
+    }
+  ],
+  "folds_file": "CV_VERSION_1_STRATIFIED_5FOLD_SEED42_folds.csv",
+  "folds_sha256": "029196f9d5536bd7dbf5189fe02ea87159a23f9da7ccdd6fba8d671f255fbad7",
+  "freeze_transition": "Task 003B owner-approved freeze; folds.csv preserved exactly, not regenerated",
+  "frozen": true,
+  "group_column": null,
+  "id_in_features": false,
+  "n_splits": 5,
+  "observation_date_column": null,
+  "owner_approval_date": "2026-12-15",
+  "purge_days": null,
+  "rationale": "Only feasible primary design from supplied columns: no customer key and no observation-date column exist (Phase 2 reproduced), so group-disjoint/chronological/purged splits cannot be constructed. Snapshot-level stratified assumption; not score-selected.",
+  "secondary_seeds_preserved": [
+    21,
+    84,
+    123
+  ],
+  "seed": 42,
+  "shuffle": true,
+  "strategy": "StratifiedKFold",
+  "target_column": "liquidity_stress_next_30d",
+  "target_negative": 34000,
+  "target_positive": 6000,
+  "target_prevalence": 0.15,
+  "train_bytes": 36613471,
+  "train_rows": 40000,
+  "train_sha256": "d7b5f10e7f7855644337ad2a8f460f8581596ffc787b0a1e11944bf7ed46f185",
+  "validation_version": "CV_VERSION_1_STRATIFIED_5FOLD_SEED42"
+}
